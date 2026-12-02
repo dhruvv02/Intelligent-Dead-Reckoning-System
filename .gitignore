@@ -1,0 +1,52 @@
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# CatBoost generated information
+catboost_info/
+
+# Logs
+*.log
+
+# Generated outputs (review before committing)
+out/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.h5
+*.keras
+
+# Secrets
+.env
+.env.*
+!.env.example
+# Experimental outputs
+lab/out/
+
+# Generated Python cache
+lab/**/__pycache__/
+# Project-generated outputs and datasets
+/out/
+/lab/out/
+
+# Virtual environments
+venv/
+.venv/
+env/
+venv_maps/
+
+# Python cache
+**/__pycache__/

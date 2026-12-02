@@ -1,0 +1,191 @@
+drive,phone,start,tunnel_s,method,distance_m,error_m
+VW_Golf__Expressway__recording_1,Mi_11,4064,30,1 last GPS,562.0,32.5
+VW_Golf__Expressway__recording_1,Mi_11,4064,30,2 gyro,562.0,28.1
+VW_Golf__Expressway__recording_1,Mi_11,4064,30,5 FULL,562.0,31.9
+VW_Golf__Expressway__recording_1,Mi_11,4064,30,6 FULL+map,562.0,29.9
+VW_Golf__Expressway__recording_1,Mi_11,4064,30,8 vehicle speed+map,562.0,21.8
+VW_Golf__Expressway__recording_1,Mi_11,4064,60,1 last GPS,1167.1,59.6
+VW_Golf__Expressway__recording_1,Mi_11,4064,60,2 gyro,1167.1,25.5
+VW_Golf__Expressway__recording_1,Mi_11,4064,60,5 FULL,1167.1,15.3
+VW_Golf__Expressway__recording_1,Mi_11,4064,60,6 FULL+map,1167.1,4.2
+VW_Golf__Expressway__recording_1,Mi_11,4064,60,8 vehicle speed+map,1167.1,20.4
+VW_Golf__Expressway__recording_1,Mi_11,7536,30,1 last GPS,163.5,264.3
+VW_Golf__Expressway__recording_1,Mi_11,7536,30,2 gyro,163.5,243.0
+VW_Golf__Expressway__recording_1,Mi_11,7536,30,5 FULL,163.5,109.8
+VW_Golf__Expressway__recording_1,Mi_11,7536,30,6 FULL+map,163.5,38.2
+VW_Golf__Expressway__recording_1,Mi_11,7536,30,8 vehicle speed+map,163.5,59.0
+VW_Golf__Expressway__recording_1,Mi_11,7536,60,1 last GPS,164.0,697.3
+VW_Golf__Expressway__recording_1,Mi_11,7536,60,2 gyro,164.0,661.7
+VW_Golf__Expressway__recording_1,Mi_11,7536,60,5 FULL,164.0,131.9
+VW_Golf__Expressway__recording_1,Mi_11,7536,60,6 FULL+map,164.0,156.9
+VW_Golf__Expressway__recording_1,Mi_11,7536,60,8 vehicle speed+map,164.0,59.2
+VW_Golf__Expressway__recording_1,Mi_11,7536,120,1 last GPS,1003.4,2383.8
+VW_Golf__Expressway__recording_1,Mi_11,7536,120,2 gyro,1003.4,773.5
+VW_Golf__Expressway__recording_1,Mi_11,7536,120,5 FULL,1003.4,223.9
+VW_Golf__Expressway__recording_1,Mi_11,7536,120,6 FULL+map,1003.4,773.8
+VW_Golf__Expressway__recording_1,Mi_11,7536,120,8 vehicle speed+map,1003.4,767.9
+VW_Golf__Expressway__recording_1,Mi_11,24434,30,1 last GPS,646.6,2.7
+VW_Golf__Expressway__recording_1,Mi_11,24434,30,2 gyro,646.6,7.0
+VW_Golf__Expressway__recording_1,Mi_11,24434,30,5 FULL,646.6,8.3
+VW_Golf__Expressway__recording_1,Mi_11,24434,30,6 FULL+map,646.6,9.3
+VW_Golf__Expressway__recording_1,Mi_11,24434,30,8 vehicle speed+map,646.6,14.5
+VW_Golf__Expressway__recording_1,Mi_11,24434,60,1 last GPS,1188.6,207.9
+VW_Golf__Expressway__recording_1,Mi_11,24434,60,2 gyro,1188.6,117.3
+VW_Golf__Expressway__recording_1,Mi_11,24434,60,5 FULL,1188.6,23.1
+VW_Golf__Expressway__recording_1,Mi_11,24434,60,6 FULL+map,1188.6,41.1
+VW_Golf__Expressway__recording_1,Mi_11,24434,60,8 vehicle speed+map,1188.6,25.8
+VW_Golf__Expressway__recording_1,Mi_11,24434,120,1 last GPS,1312.9,1366.8
+VW_Golf__Expressway__recording_1,Mi_11,24434,120,2 gyro,1312.9,1288.0
+VW_Golf__Expressway__recording_1,Mi_11,24434,120,5 FULL,1312.9,89.9
+VW_Golf__Expressway__recording_1,Mi_11,24434,120,6 FULL+map,1312.9,25.4
+VW_Golf__Expressway__recording_1,Mi_11,24434,120,8 vehicle speed+map,1312.9,15.7
+VW_Golf__Expressway__recording_1,Mi_11,27001,30,1 last GPS,556.5,16.8
+VW_Golf__Expressway__recording_1,Mi_11,27001,30,2 gyro,556.5,18.1
+VW_Golf__Expressway__recording_1,Mi_11,27001,30,5 FULL,556.5,20.6
+VW_Golf__Expressway__recording_1,Mi_11,27001,30,6 FULL+map,556.5,21.9
+VW_Golf__Expressway__recording_1,Mi_11,27001,30,8 vehicle speed+map,556.5,13.0
+VW_Golf__Expressway__recording_1,Mi_11,27001,60,1 last GPS,987.0,171.8
+VW_Golf__Expressway__recording_1,Mi_11,27001,60,2 gyro,987.0,172.6
+VW_Golf__Expressway__recording_1,Mi_11,27001,60,5 FULL,987.0,28.7
+VW_Golf__Expressway__recording_1,Mi_11,27001,60,6 FULL+map,987.0,67.7
+VW_Golf__Expressway__recording_1,Mi_11,27001,60,8 vehicle speed+map,987.0,13.2
+VW_Golf__Expressway__recording_1,Mi_11,27001,120,1 last GPS,1746.2,583.9
+VW_Golf__Expressway__recording_1,Mi_11,27001,120,2 gyro,1746.2,586.9
+VW_Golf__Expressway__recording_1,Mi_11,27001,120,5 FULL,1746.2,70.5
+VW_Golf__Expressway__recording_1,Mi_11,27001,120,6 FULL+map,1746.2,137.0
+VW_Golf__Expressway__recording_1,Mi_11,27001,120,8 vehicle speed+map,1746.2,25.2
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,30,1 last GPS,203.3,54.3
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,30,2 gyro,203.3,54.6
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,30,5 FULL,203.3,10.1
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,30,6 FULL+map,203.3,31.1
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,30,8 vehicle speed+map,203.3,5.4
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,60,1 last GPS,400.4,120.8
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,60,2 gyro,400.4,121.1
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,60,5 FULL,400.4,8.6
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,60,6 FULL+map,400.4,6.3
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,60,8 vehicle speed+map,400.4,10.5
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,120,1 last GPS,809.0,245.3
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,120,2 gyro,809.0,227.8
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,120,5 FULL,809.0,41.6
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,120,6 FULL+map,809.0,6.9
+VW_Golf__Urban_Road__recording_1,Mi_11,12805,120,8 vehicle speed+map,809.0,5.8
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,30,1 last GPS,281.1,81.2
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,30,2 gyro,281.1,81.2
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,30,5 FULL,281.1,4.5
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,30,6 FULL+map,281.1,9.8
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,30,8 vehicle speed+map,281.1,5.7
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,60,1 last GPS,516.7,114.0
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,60,2 gyro,516.7,114.1
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,60,5 FULL,516.7,24.8
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,60,6 FULL+map,516.7,62.2
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,60,8 vehicle speed+map,516.7,4.4
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,120,1 last GPS,1193.4,385.1
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,120,2 gyro,1193.4,385.4
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,120,5 FULL,1193.4,27.8
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,120,6 FULL+map,1193.4,45.0
+VW_Golf__Urban_Road__recording_1,Mi_11,22357,120,8 vehicle speed+map,1193.4,3.4
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,30,1 last GPS,180.7,53.4
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,30,2 gyro,180.7,11.8
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,30,5 FULL,180.7,27.1
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,30,6 FULL+map,180.7,22.1
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,30,8 vehicle speed+map,180.7,20.1
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,60,1 last GPS,345.5,45.4
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,60,2 gyro,345.5,5.2
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,60,5 FULL,345.5,55.1
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,60,6 FULL+map,345.5,13.9
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,60,8 vehicle speed+map,345.5,13.6
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,120,1 last GPS,1008.9,280.3
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,120,2 gyro,1008.9,326.8
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,120,5 FULL,1008.9,140.4
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,120,6 FULL+map,1008.9,261.5
+VW_Golf__Urban_Road__recording_1,Mi_11,26387,120,8 vehicle speed+map,1008.9,20.8
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,30,1 last GPS,433.1,65.2
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,30,2 gyro,433.1,65.3
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,30,5 FULL,433.1,19.8
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,30,6 FULL+map,433.1,32.0
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,30,8 vehicle speed+map,433.1,7.0
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,60,1 last GPS,620.3,123.4
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,60,2 gyro,620.3,123.7
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,60,5 FULL,620.3,19.8
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,60,6 FULL+map,620.3,4.7
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,60,8 vehicle speed+map,620.3,9.8
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,120,1 last GPS,1409.5,85.8
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,120,2 gyro,1409.5,93.0
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,120,5 FULL,1409.5,65.0
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,120,6 FULL+map,1409.5,156.2
+VW_Golf__Urban_Road__recording_1,Mi_11,29164,120,8 vehicle speed+map,1409.5,30.7
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,30,1 last GPS,385.0,148.8
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,30,2 gyro,385.0,147.3
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,30,5 FULL,385.0,70.1
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,30,6 FULL+map,385.0,49.0
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,30,8 vehicle speed+map,385.0,9.3
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,60,1 last GPS,580.4,107.9
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,60,2 gyro,580.4,101.1
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,60,5 FULL,580.4,74.8
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,60,6 FULL+map,580.4,20.1
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,60,8 vehicle speed+map,580.4,5.1
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,120,1 last GPS,600.8,368.3
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,120,2 gyro,600.8,364.3
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,120,5 FULL,600.8,90.2
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,120,6 FULL+map,600.8,37.8
+VW_Golf__Urban_Road__recording_1,Mi_11,36784,120,8 vehicle speed+map,600.8,10.4
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,30,1 last GPS,957.2,52.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,30,2 gyro,957.2,8.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,30,5 FULL,957.2,6.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,30,6 FULL+map,957.2,8.4
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,30,8 vehicle speed+map,957.2,7.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,60,1 last GPS,1867.5,161.7
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,60,2 gyro,1867.5,50.5
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,60,5 FULL,1867.5,9.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,60,6 FULL+map,1867.5,10.7
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,60,8 vehicle speed+map,1867.5,4.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,120,1 last GPS,3750.6,132.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,120,2 gyro,3750.6,95.4
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,120,5 FULL,3750.6,12.4
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,120,6 FULL+map,3750.6,112.6
+VW_Passat__Highway__recording_1,iPhone_8_Plus,8085,120,8 vehicle speed+map,3750.6,68.5
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,30,1 last GPS,966.5,78.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,30,2 gyro,966.5,78.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,30,5 FULL,966.5,11.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,30,6 FULL+map,966.5,12.2
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,30,8 vehicle speed+map,966.5,1.6
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,60,1 last GPS,1929.2,149.2
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,60,2 gyro,1929.2,150.1
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,60,5 FULL,1929.2,21.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,60,6 FULL+map,1929.2,3.9
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,60,8 vehicle speed+map,1929.2,4.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,120,1 last GPS,3823.1,327.7
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,120,2 gyro,3823.1,261.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,120,5 FULL,3823.1,27.6
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,120,6 FULL+map,3823.1,26.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,29322,120,8 vehicle speed+map,3823.1,11.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,30,1 last GPS,927.7,52.1
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,30,2 gyro,927.7,7.1
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,30,5 FULL,927.7,15.2
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,30,6 FULL+map,927.7,18.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,30,8 vehicle speed+map,927.7,12.1
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,60,1 last GPS,1887.1,148.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,60,2 gyro,1887.1,29.9
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,60,5 FULL,1887.1,19.4
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,60,6 FULL+map,1887.1,45.5
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,60,8 vehicle speed+map,1887.1,7.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,120,1 last GPS,3758.8,55.6
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,120,2 gyro,3758.8,48.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,120,5 FULL,3758.8,40.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,120,6 FULL+map,3758.8,404.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,30767,120,8 vehicle speed+map,3758.8,196.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,30,1 last GPS,862.7,74.2
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,30,2 gyro,862.7,57.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,30,5 FULL,862.7,9.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,30,6 FULL+map,862.7,13.0
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,30,8 vehicle speed+map,862.7,0.2
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,60,1 last GPS,1747.2,195.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,60,2 gyro,1747.2,99.6
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,60,5 FULL,1747.2,11.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,60,6 FULL+map,1747.2,124.2
+VW_Passat__Highway__recording_1,iPhone_8_Plus,31860,60,8 vehicle speed+map,1747.2,69.5
+VW_Passat__Highway__recording_1,iPhone_8_Plus,33624,30,1 last GPS,910.5,18.4
+VW_Passat__Highway__recording_1,iPhone_8_Plus,33624,30,2 gyro,910.5,18.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,33624,30,5 FULL,910.5,9.8
+VW_Passat__Highway__recording_1,iPhone_8_Plus,33624,30,6 FULL+map,910.5,73.3
+VW_Passat__Highway__recording_1,iPhone_8_Plus,33624,30,8 vehicle speed+map,910.5,43.5

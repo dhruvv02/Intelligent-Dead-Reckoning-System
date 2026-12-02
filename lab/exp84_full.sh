@@ -1,0 +1,15 @@
+#!/bin/zsh
+# exp84: tuned anchored trees in the full system with the v17 analog; development sets IO-VNBD validation + comma c2-c5, against v17.
+cd "/Users/cosec/Downloads/Intelligent Dead Reckoning System/idr_advanced"
+P=/usr/local/bin/python3; C=/Volumes/T7/idr_data
+[ -d $C/comma_drives_c2 ] || { echo "T7 missing"; exit 1; }
+B=(V11=true OWNSTOP=true ANCHOR=true TYRE=true PRACTICE=true PRACTICE_KEEP_CHECK=true CARRY=true)
+for kind in big63 leaf200; do
+  $P lab/exp36_variants.py fit $kind 2>&1 | grep -v -i warn | tail -2
+  export EXP_ANALOG=0.05,1.0,0.6 EXP_ANALOG_HISTORY=900
+  $P lab/exp36_variants.py full $kind 2>&1 | grep -E " in |Error|Traceback"
+  for k in 2 3 4 5; do NAV_MAPS=$C/comma_maps NAV_DRIVES=$C/comma_drives_c$k $P lab/exp36_nav.py x84_${kind}_c$k $B "MODELS=\"lab/out/exp36_$kind.pkl\"" 2>&1 | grep -E "Error|Traceback"; done
+  unset EXP_ANALOG EXP_ANALOG_HISTORY
+  echo "done $kind"
+done
+echo EXP84 DONE
